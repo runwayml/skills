@@ -53,9 +53,9 @@ npm --prefix tooling run build:plugin
 
 This creates `.build/runway-api-4.0.1.zip`. It exports the root plugin files and active Dev skills from an explicit allowlist, excluding the Claude plugin folder and development files. Package validation and native authentication are separate checks.
 
-## Cursor
+## Grok Build
 
-The root `.cursor-plugin/plugin.json` defines **Runway Dev** (`runway-api`) and selects the root developer skills and MCP connection. For testing, use Cursor's local plugin workflow or its repository install flow with the branch containing this package. A standalone [MCP connection](https://docs.dev.runwayml.com/guides/mcp/) remains available; adding only MCP does not install skills.
+Grok Build is the new name for Cursor; the plugin folder and manifest keep their `cursor` names. The root `.cursor-plugin/plugin.json` defines **Runway Dev** (`runway-api`) and selects the root developer skills and MCP connection. For testing, use Grok Build's local plugin workflow or its repository install flow with the branch containing this package. A standalone [MCP connection](https://docs.dev.runwayml.com/guides/mcp/) remains available; adding only MCP does not install skills.
 
 ## Replit
 
