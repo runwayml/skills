@@ -30,7 +30,7 @@ If schema checksums change, review the upstream schema diff before updating `too
 ## Updating a release
 
 - Keep the version aligned in `plugin.json`, `claude/.claude-plugin/plugin.json`, `.cursor-plugin/plugin.json`, and `.claude-plugin/marketplace.json`. Update the changelog and manifest release notes.
-- When adding skill resources, update the export allowlist in `tooling/scripts/build-dev-plugin.ts` and Cursor's explicit skill paths. Keep model contracts in linked current docs.
+- When adding skill resources, update the export allowlist in `tooling/scripts/build-dev-plugin.ts` and Grok Build's (formerly Cursor) explicit skill paths. Keep model contracts in linked current docs.
 - Test installation, setup, authenticated tool calls, and reconnect behavior in each supported host. Keep the manifest's reviewer cases aligned with supported behavior; record results against the release commit outside the package.
 
 ## Distribution
@@ -39,6 +39,6 @@ The install ID is `runway-api`; the display name is Runway Dev.
 
 - Codex and ChatGPT use the portable ZIP; Codex also supports `.agents/plugins/marketplace.json`.
 - Claude Code uses the root `.claude-plugin/marketplace.json`, whose entry points at `claude/`. Anthropic manages its official listing and commit pin, so merging here does not update that listing automatically; its source must point at the `claude/` folder.
-- Cursor uses the root `.cursor-plugin/plugin.json` and native `.mcp.json`.
+- Grok Build uses the root `.cursor-plugin/plugin.json` and native `.mcp.json`.
 
-Keep MCP configuration free of credentials. Check current [OpenAI](https://developers.openai.com/plugins/deploy/submission) and [Cursor](https://cursor.com/docs/reference/plugins) requirements when publishing an update.
+Keep MCP configuration free of credentials. Check current [OpenAI](https://developers.openai.com/plugins/deploy/submission) and [Grok Build](https://cursor.com/docs/reference/plugins) requirements when publishing an update.
